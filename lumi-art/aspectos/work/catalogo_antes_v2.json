@@ -1,0 +1,2682 @@
+{
+  "version": 1,
+  "generado": "2026-10-17",
+  "coherenciaMonedas": "20–35 monedas por etapa (estrellas×10 + (combo−1)×5)",
+  "rarezas": {
+    "normal": {
+      "nombre": "Normal",
+      "color": "#A9B4CC",
+      "color2": "#5D6680",
+      "obtener": "Se desbloquea al superar etapas"
+    },
+    "raro": {
+      "nombre": "Raro",
+      "color": "#4DA8FF",
+      "color2": "#1F4F99",
+      "obtener": "Se compra con monedas"
+    },
+    "epico": {
+      "nombre": "Épico",
+      "color": "#B26BFF",
+      "color2": "#4F2A8C",
+      "obtener": "Monedas + ver anuncios (cuando existan)"
+    },
+    "legendario": {
+      "nombre": "Legendario",
+      "color": "#FFC93C",
+      "color2": "#8A5A00",
+      "obtener": "Paquete con dinero real, activación por código"
+    }
+  },
+  "colorRetrocesoReservado": "#FF963C",
+  "franjaNaranjaReservada": {
+    "tonoGrados": [
+      12,
+      40
+    ],
+    "saturacionMin": 0.4,
+    "brilloMin": 0.5
+  },
+  "formatoHojas": {
+    "idle": {
+      "archivo": "idle.png",
+      "frames": 8,
+      "fps": 10
+    },
+    "movimiento": {
+      "archivo": "movimiento.png",
+      "frames": 8,
+      "fps": 12
+    },
+    "lobby": {
+      "archivo": "lobby.png",
+      "frames": 12,
+      "fps": 10,
+      "version2x": "lobby@2x.png"
+    }
+  },
+  "paquetes": [
+    {
+      "id": "paquete_fenix",
+      "nombre": "Paquete Fénix",
+      "incluye": [
+        "fenix_alba"
+      ],
+      "precioReal": "US$ 2,99"
+    },
+    {
+      "id": "paquete_dragon",
+      "nombre": "Paquete Dragón",
+      "incluye": [
+        "dragon_luz"
+      ],
+      "precioReal": "US$ 2,99"
+    },
+    {
+      "id": "paquete_constelacion",
+      "nombre": "Paquete Constelación",
+      "incluye": [
+        "ciervo_estelar"
+      ],
+      "precioReal": "US$ 2,99"
+    },
+    {
+      "id": "paquete_leyenda",
+      "nombre": "Trilogía de leyenda",
+      "incluye": [
+        "fenix_alba",
+        "dragon_luz",
+        "ciervo_estelar"
+      ],
+      "precioReal": "US$ 6,99"
+    }
+  ],
+  "aspectos": [
+    {
+      "id": "clasico",
+      "nombre": "Clásico",
+      "rareza": "normal",
+      "etapa": 1,
+      "precio": 0,
+      "existente": true,
+      "cuerpo": "luciernaga",
+      "desc": "La luz dorada de siempre.",
+      "paleta": [
+        "#FFD25A",
+        "#FFE94A",
+        "#FFFFEB",
+        "#8BC34A"
+      ],
+      "vientre": "#FFE94A",
+      "glow": "#FFE94A",
+      "estela": {
+        "cuerpo": "#FFD25A",
+        "brillo": "#FFE94A",
+        "nucleo": "#FFFFEB",
+        "alfaBrillo": 70,
+        "anchosCeldas": {
+          "brilloExterior": 1.3,
+          "brilloInterior": 0.85,
+          "cuerpo": 0.48,
+          "nucleo": 0.16
+        },
+        "ondulacionHz": 1.43,
+        "arcoiris": null,
+        "particulas": null,
+        "textura": null,
+        "texturaDesplazPxSeg": 0
+      },
+      "captura": {
+        "tipo": "procedural",
+        "destello": "#FFFFC8",
+        "particulasExtra": null
+      },
+      "accesorio": null,
+      "obtencion": {
+        "tipo": "etapa",
+        "etapa": 1,
+        "texto": "Gratis desde el inicio"
+      },
+      "implementacion": {
+        "cuerpo": "sprites existentes lumi_normal / lumi_dibujando con vientre teñido (máscara en comun/)",
+        "vientre": "procedural (tinte sobre máscara)",
+        "accesorio": null,
+        "glow": "procedural (RadialGradient)",
+        "estela": "procedural (4 trazos)",
+        "particulas": "procedural",
+        "captura": "procedural (destello + anillo + particulasExtra)",
+        "hojasDeReferencia": "idle/movimiento/lobby.png (alternativa si se prefiere todo en sprites)"
+      },
+      "retroceso": {
+        "colorEstela": "#FF963C",
+        "brillo": "argb(70,255,150,60)",
+        "nucleo": "#FFEBD2",
+        "nota": "Igual para todos los aspectos: la estela pasa al naranja reservado.",
+        "hojaPersonaje": "movimiento.png",
+        "fpsMultiplicador": 1.35,
+        "particulasRebobinado": {
+          "forma": "chispa",
+          "colores": [
+            "#FFD25A",
+            "#FFE94A",
+            "#FFFFEB"
+          ],
+          "porSegundo": 8,
+          "vidaSeg": [
+            0.25,
+            0.45
+          ],
+          "tamCeldas": [
+            0.15,
+            0.25
+          ],
+          "origen": "cabeza",
+          "direccion": "hacia la cabeza"
+        }
+      },
+      "sprite": {
+        "framePx": 128,
+        "celdasPorFrame": 3.2,
+        "anclaPx": [
+          64,
+          64
+        ]
+      },
+      "archivos": {
+        "carpeta": "clasico/",
+        "miniatura": "miniaturas/clasico.png",
+        "idle": "idle.png",
+        "movimiento": "movimiento.png",
+        "lobby": "lobby.png",
+        "lobby2x": "lobby@2x.png"
+      },
+      "estadoTienda": "disponible"
+    },
+    {
+      "id": "brote",
+      "nombre": "Brote",
+      "rareza": "normal",
+      "etapa": 5,
+      "precio": 0,
+      "cuerpo": "luciernaga",
+      "desc": "Un brote verde le crece en la cabeza: la primavera vuelve contigo.",
+      "paleta": [
+        "#7FE08A",
+        "#B6F28C",
+        "#F4FFE8",
+        "#3FA65A"
+      ],
+      "vientre": "#A6EE7A",
+      "glow": "#B6F28C",
+      "estela": {
+        "cuerpo": "#7FE08A",
+        "brillo": "#B6F28C",
+        "nucleo": "#F4FFE8",
+        "alfaBrillo": 70,
+        "anchosCeldas": {
+          "brilloExterior": 1.3,
+          "brilloInterior": 0.85,
+          "cuerpo": 0.48,
+          "nucleo": 0.16
+        },
+        "ondulacionHz": 1.43,
+        "arcoiris": null,
+        "particulas": {
+          "forma": "hoja",
+          "colores": [
+            "#5CC46B",
+            "#A6E86F"
+          ],
+          "porSegundo": 6,
+          "vidaSeg": [
+            0.6,
+            1.0
+          ],
+          "tamCeldas": [
+            0.35,
+            0.55
+          ],
+          "velCeldas": [
+            0.5,
+            1.5
+          ],
+          "gravedadCeldas": 0.8,
+          "origen": "estela",
+          "giroGradosSeg": 120
+        },
+        "textura": null,
+        "texturaDesplazPxSeg": 0
+      },
+      "captura": {
+        "tipo": "procedural",
+        "destello": "#E8FFD8",
+        "particulasExtra": {
+          "forma": "hoja",
+          "colores": [
+            "#5CC46B",
+            "#A6E86F",
+            "#F4FFE8"
+          ],
+          "porSegundo": 0,
+          "vidaSeg": [
+            0.6,
+            1.1
+          ],
+          "tamCeldas": [
+            0.4,
+            0.7
+          ],
+          "velCeldas": [
+            2,
+            6
+          ],
+          "gravedadCeldas": 2.0,
+          "origen": "zona",
+          "giroGradosSeg": 200,
+          "cantidad": 24
+        }
+      },
+      "accesorio": "brote",
+      "obtencion": {
+        "tipo": "etapa",
+        "etapa": 5,
+        "texto": "Supera la etapa 5"
+      },
+      "implementacion": {
+        "cuerpo": "sprites existentes lumi_normal / lumi_dibujando con vientre teñido (máscara en comun/)",
+        "vientre": "procedural (tinte sobre máscara)",
+        "accesorio": "procedural (Canvas)",
+        "glow": "procedural (RadialGradient)",
+        "estela": "procedural (4 trazos)",
+        "particulas": "procedural",
+        "captura": "procedural (destello + anillo + particulasExtra)",
+        "hojasDeReferencia": "idle/movimiento/lobby.png (alternativa si se prefiere todo en sprites)"
+      },
+      "retroceso": {
+        "colorEstela": "#FF963C",
+        "brillo": "argb(70,255,150,60)",
+        "nucleo": "#FFEBD2",
+        "nota": "Igual para todos los aspectos: la estela pasa al naranja reservado.",
+        "hojaPersonaje": "movimiento.png",
+        "fpsMultiplicador": 1.35,
+        "particulasRebobinado": {
+          "forma": "chispa",
+          "colores": [
+            "#7FE08A",
+            "#B6F28C",
+            "#F4FFE8"
+          ],
+          "porSegundo": 8,
+          "vidaSeg": [
+            0.25,
+            0.45
+          ],
+          "tamCeldas": [
+            0.15,
+            0.25
+          ],
+          "origen": "cabeza",
+          "direccion": "hacia la cabeza"
+        }
+      },
+      "sprite": {
+        "framePx": 128,
+        "celdasPorFrame": 3.2,
+        "anclaPx": [
+          64,
+          64
+        ]
+      },
+      "archivos": {
+        "carpeta": "brote/",
+        "miniatura": "miniaturas/brote.png",
+        "idle": "idle.png",
+        "movimiento": "movimiento.png",
+        "lobby": "lobby.png",
+        "lobby2x": "lobby@2x.png"
+      },
+      "estadoTienda": "disponible"
+    },
+    {
+      "id": "rocio",
+      "nombre": "Rocío",
+      "rareza": "normal",
+      "etapa": 12,
+      "precio": 0,
+      "cuerpo": "luciernaga",
+      "desc": "Lleva gotas de rocío de la primera mañana.",
+      "paleta": [
+        "#8FE3FF",
+        "#C8F3FF",
+        "#FFFFFF",
+        "#4BB8E0"
+      ],
+      "vientre": "#9FE8FF",
+      "glow": "#BDEFFF",
+      "estela": {
+        "cuerpo": "#8FE3FF",
+        "brillo": "#BDEFFF",
+        "nucleo": "#FFFFFF",
+        "alfaBrillo": 70,
+        "anchosCeldas": {
+          "brilloExterior": 1.3,
+          "brilloInterior": 0.85,
+          "cuerpo": 0.48,
+          "nucleo": 0.16
+        },
+        "ondulacionHz": 1.43,
+        "arcoiris": null,
+        "particulas": {
+          "forma": "gota",
+          "colores": [
+            "#E8FBFF",
+            "#9FE8FF"
+          ],
+          "porSegundo": 8,
+          "vidaSeg": [
+            0.4,
+            0.8
+          ],
+          "tamCeldas": [
+            0.2,
+            0.35
+          ],
+          "velCeldas": [
+            0.2,
+            0.8
+          ],
+          "gravedadCeldas": 2.5,
+          "origen": "estela",
+          "giroGradosSeg": 0
+        },
+        "textura": null,
+        "texturaDesplazPxSeg": 0
+      },
+      "captura": {
+        "tipo": "procedural",
+        "destello": "#E6FAFF",
+        "particulasExtra": {
+          "forma": "gota",
+          "colores": [
+            "#E8FBFF",
+            "#8FE3FF"
+          ],
+          "porSegundo": 0,
+          "vidaSeg": [
+            0.5,
+            0.9
+          ],
+          "tamCeldas": [
+            0.25,
+            0.45
+          ],
+          "velCeldas": [
+            2,
+            6
+          ],
+          "gravedadCeldas": 4.0,
+          "origen": "zona",
+          "giroGradosSeg": 0,
+          "cantidad": 30
+        }
+      },
+      "accesorio": "rocio",
+      "obtencion": {
+        "tipo": "etapa",
+        "etapa": 12,
+        "texto": "Supera la etapa 12"
+      },
+      "implementacion": {
+        "cuerpo": "sprites existentes lumi_normal / lumi_dibujando con vientre teñido (máscara en comun/)",
+        "vientre": "procedural (tinte sobre máscara)",
+        "accesorio": "procedural (Canvas)",
+        "glow": "procedural (RadialGradient)",
+        "estela": "procedural (4 trazos)",
+        "particulas": "procedural",
+        "captura": "procedural (destello + anillo + particulasExtra)",
+        "hojasDeReferencia": "idle/movimiento/lobby.png (alternativa si se prefiere todo en sprites)"
+      },
+      "retroceso": {
+        "colorEstela": "#FF963C",
+        "brillo": "argb(70,255,150,60)",
+        "nucleo": "#FFEBD2",
+        "nota": "Igual para todos los aspectos: la estela pasa al naranja reservado.",
+        "hojaPersonaje": "movimiento.png",
+        "fpsMultiplicador": 1.35,
+        "particulasRebobinado": {
+          "forma": "chispa",
+          "colores": [
+            "#8FE3FF",
+            "#C8F3FF",
+            "#FFFFFF"
+          ],
+          "porSegundo": 8,
+          "vidaSeg": [
+            0.25,
+            0.45
+          ],
+          "tamCeldas": [
+            0.15,
+            0.25
+          ],
+          "origen": "cabeza",
+          "direccion": "hacia la cabeza"
+        }
+      },
+      "sprite": {
+        "framePx": 128,
+        "celdasPorFrame": 3.2,
+        "anclaPx": [
+          64,
+          64
+        ]
+      },
+      "archivos": {
+        "carpeta": "rocio/",
+        "miniatura": "miniaturas/rocio.png",
+        "idle": "idle.png",
+        "movimiento": "movimiento.png",
+        "lobby": "lobby.png",
+        "lobby2x": "lobby@2x.png"
+      },
+      "estadoTienda": "disponible"
+    },
+    {
+      "id": "farol",
+      "nombre": "Luciérnaga de farol",
+      "rareza": "normal",
+      "etapa": 25,
+      "precio": 0,
+      "cuerpo": "luciernaga",
+      "desc": "Su vientre es un farolillo de papel, como los de la tarde de los recuerdos.",
+      "paleta": [
+        "#FFF1A8",
+        "#FFF8D6",
+        "#FFFFFF",
+        "#7A5233"
+      ],
+      "vientre": "#FFF3B8",
+      "glow": "#FFF1B0",
+      "estela": {
+        "cuerpo": "#FFF1A8",
+        "brillo": "#FFF6C8",
+        "nucleo": "#FFFFFF",
+        "alfaBrillo": 70,
+        "anchosCeldas": {
+          "brilloExterior": 1.3,
+          "brilloInterior": 0.85,
+          "cuerpo": 0.48,
+          "nucleo": 0.16
+        },
+        "ondulacionHz": 1.43,
+        "arcoiris": null,
+        "particulas": {
+          "forma": "chispa",
+          "colores": [
+            "#FFFFFF",
+            "#FFF6C8"
+          ],
+          "porSegundo": 10,
+          "vidaSeg": [
+            0.3,
+            0.6
+          ],
+          "tamCeldas": [
+            0.15,
+            0.25
+          ],
+          "velCeldas": [
+            0.3,
+            1.0
+          ],
+          "gravedadCeldas": -0.5,
+          "origen": "estela",
+          "giroGradosSeg": 0
+        },
+        "textura": null,
+        "texturaDesplazPxSeg": 0
+      },
+      "captura": {
+        "tipo": "procedural",
+        "destello": "#FFFBE6",
+        "particulasExtra": {
+          "forma": "farolillo",
+          "colores": [
+            "#FFF6C8",
+            "#FFFFFF"
+          ],
+          "porSegundo": 0,
+          "vidaSeg": [
+            1.0,
+            1.6
+          ],
+          "tamCeldas": [
+            0.5,
+            0.8
+          ],
+          "velCeldas": [
+            0.5,
+            1.5
+          ],
+          "gravedadCeldas": -2.0,
+          "origen": "zona",
+          "giroGradosSeg": 0,
+          "cantidad": 8
+        }
+      },
+      "accesorio": "farol",
+      "obtencion": {
+        "tipo": "etapa",
+        "etapa": 25,
+        "texto": "Supera la etapa 25"
+      },
+      "implementacion": {
+        "cuerpo": "sprites existentes lumi_normal / lumi_dibujando con vientre teñido (máscara en comun/)",
+        "vientre": "procedural (tinte sobre máscara)",
+        "accesorio": "procedural (Canvas)",
+        "glow": "procedural (RadialGradient)",
+        "estela": "procedural (4 trazos)",
+        "particulas": "procedural",
+        "captura": "procedural (destello + anillo + particulasExtra)",
+        "hojasDeReferencia": "idle/movimiento/lobby.png (alternativa si se prefiere todo en sprites)"
+      },
+      "retroceso": {
+        "colorEstela": "#FF963C",
+        "brillo": "argb(70,255,150,60)",
+        "nucleo": "#FFEBD2",
+        "nota": "Igual para todos los aspectos: la estela pasa al naranja reservado.",
+        "hojaPersonaje": "movimiento.png",
+        "fpsMultiplicador": 1.35,
+        "particulasRebobinado": {
+          "forma": "chispa",
+          "colores": [
+            "#FFF1A8",
+            "#FFF8D6",
+            "#FFFFFF"
+          ],
+          "porSegundo": 8,
+          "vidaSeg": [
+            0.25,
+            0.45
+          ],
+          "tamCeldas": [
+            0.15,
+            0.25
+          ],
+          "origen": "cabeza",
+          "direccion": "hacia la cabeza"
+        }
+      },
+      "sprite": {
+        "framePx": 128,
+        "celdasPorFrame": 3.2,
+        "anclaPx": [
+          64,
+          64
+        ]
+      },
+      "archivos": {
+        "carpeta": "farol/",
+        "miniatura": "miniaturas/farol.png",
+        "idle": "idle.png",
+        "movimiento": "movimiento.png",
+        "lobby": "lobby.png",
+        "lobby2x": "lobby@2x.png"
+      },
+      "estadoTienda": "disponible"
+    },
+    {
+      "id": "burbuja",
+      "nombre": "Burbuja",
+      "rareza": "normal",
+      "etapa": 40,
+      "precio": 0,
+      "cuerpo": "luciernaga",
+      "desc": "Viaja dentro de una pompa de jabón irisada.",
+      "paleta": [
+        "#C9F2FF",
+        "#E6D9FF",
+        "#FFB3F0",
+        "#A8FFE0"
+      ],
+      "vientre": "#E0D4FF",
+      "glow": "#E6D9FF",
+      "estela": {
+        "cuerpo": "#C9F2FF",
+        "brillo": "#E6D9FF",
+        "nucleo": "#FFFFFF",
+        "alfaBrillo": 70,
+        "anchosCeldas": {
+          "brilloExterior": 1.3,
+          "brilloInterior": 0.85,
+          "cuerpo": 0.48,
+          "nucleo": 0.16
+        },
+        "ondulacionHz": 1.43,
+        "arcoiris": null,
+        "particulas": {
+          "forma": "burbuja",
+          "colores": [
+            "#FFB3F0",
+            "#A8FFE0",
+            "#B3C8FF"
+          ],
+          "porSegundo": 7,
+          "vidaSeg": [
+            0.6,
+            1.2
+          ],
+          "tamCeldas": [
+            0.25,
+            0.5
+          ],
+          "velCeldas": [
+            0.2,
+            0.6
+          ],
+          "gravedadCeldas": -0.8,
+          "origen": "estela",
+          "giroGradosSeg": 0
+        },
+        "textura": null,
+        "texturaDesplazPxSeg": 0
+      },
+      "captura": {
+        "tipo": "procedural",
+        "destello": "#F3EEFF",
+        "particulasExtra": {
+          "forma": "burbuja",
+          "colores": [
+            "#FFB3F0",
+            "#A8FFE0",
+            "#B3C8FF",
+            "#FFFFFF"
+          ],
+          "porSegundo": 0,
+          "vidaSeg": [
+            0.8,
+            1.4
+          ],
+          "tamCeldas": [
+            0.3,
+            0.8
+          ],
+          "velCeldas": [
+            1,
+            4
+          ],
+          "gravedadCeldas": -1.5,
+          "origen": "zona",
+          "giroGradosSeg": 0,
+          "cantidad": 22
+        }
+      },
+      "accesorio": "burbuja",
+      "obtencion": {
+        "tipo": "etapa",
+        "etapa": 40,
+        "texto": "Supera la etapa 40"
+      },
+      "implementacion": {
+        "cuerpo": "sprites existentes lumi_normal / lumi_dibujando con vientre teñido (máscara en comun/)",
+        "vientre": "procedural (tinte sobre máscara)",
+        "accesorio": "procedural (Canvas)",
+        "glow": "procedural (RadialGradient)",
+        "estela": "procedural (4 trazos)",
+        "particulas": "procedural",
+        "captura": "procedural (destello + anillo + particulasExtra)",
+        "hojasDeReferencia": "idle/movimiento/lobby.png (alternativa si se prefiere todo en sprites)"
+      },
+      "retroceso": {
+        "colorEstela": "#FF963C",
+        "brillo": "argb(70,255,150,60)",
+        "nucleo": "#FFEBD2",
+        "nota": "Igual para todos los aspectos: la estela pasa al naranja reservado.",
+        "hojaPersonaje": "movimiento.png",
+        "fpsMultiplicador": 1.35,
+        "particulasRebobinado": {
+          "forma": "chispa",
+          "colores": [
+            "#C9F2FF",
+            "#E6D9FF",
+            "#FFB3F0"
+          ],
+          "porSegundo": 8,
+          "vidaSeg": [
+            0.25,
+            0.45
+          ],
+          "tamCeldas": [
+            0.15,
+            0.25
+          ],
+          "origen": "cabeza",
+          "direccion": "hacia la cabeza"
+        }
+      },
+      "sprite": {
+        "framePx": 128,
+        "celdasPorFrame": 3.2,
+        "anclaPx": [
+          64,
+          64
+        ]
+      },
+      "archivos": {
+        "carpeta": "burbuja/",
+        "miniatura": "miniaturas/burbuja.png",
+        "idle": "idle.png",
+        "movimiento": "movimiento.png",
+        "lobby": "lobby.png",
+        "lobby2x": "lobby@2x.png"
+      },
+      "estadoTienda": "disponible"
+    },
+    {
+      "id": "diente_leon",
+      "nombre": "Diente de león",
+      "rareza": "normal",
+      "etapa": 60,
+      "precio": 0,
+      "cuerpo": "luciernaga",
+      "desc": "Una corona de semillas que el viento lleva a todas partes.",
+      "paleta": [
+        "#F2F7E8",
+        "#FFFFFF",
+        "#C9E3A6",
+        "#7FA35C"
+      ],
+      "vientre": "#F4F8EA",
+      "glow": "#FFFFFF",
+      "estela": {
+        "cuerpo": "#EEF5E0",
+        "brillo": "#FFFFFF",
+        "nucleo": "#FFFFFF",
+        "alfaBrillo": 70,
+        "anchosCeldas": {
+          "brilloExterior": 1.3,
+          "brilloInterior": 0.85,
+          "cuerpo": 0.48,
+          "nucleo": 0.16
+        },
+        "ondulacionHz": 1.43,
+        "arcoiris": null,
+        "particulas": {
+          "forma": "semilla",
+          "colores": [
+            "#FFFFFF",
+            "#F2F7E8"
+          ],
+          "porSegundo": 6,
+          "vidaSeg": [
+            0.8,
+            1.4
+          ],
+          "tamCeldas": [
+            0.3,
+            0.45
+          ],
+          "velCeldas": [
+            0.4,
+            1.2
+          ],
+          "gravedadCeldas": -0.6,
+          "origen": "estela",
+          "giroGradosSeg": 40
+        },
+        "textura": null,
+        "texturaDesplazPxSeg": 0
+      },
+      "captura": {
+        "tipo": "procedural",
+        "destello": "#FFFFF2",
+        "particulasExtra": {
+          "forma": "semilla",
+          "colores": [
+            "#FFFFFF",
+            "#F2F7E8"
+          ],
+          "porSegundo": 0,
+          "vidaSeg": [
+            1.0,
+            1.8
+          ],
+          "tamCeldas": [
+            0.35,
+            0.55
+          ],
+          "velCeldas": [
+            1,
+            3
+          ],
+          "gravedadCeldas": -1.0,
+          "origen": "zona",
+          "giroGradosSeg": 60,
+          "cantidad": 26
+        }
+      },
+      "accesorio": "diente_leon",
+      "obtencion": {
+        "tipo": "etapa",
+        "etapa": 60,
+        "texto": "Supera la etapa 60"
+      },
+      "implementacion": {
+        "cuerpo": "sprites existentes lumi_normal / lumi_dibujando con vientre teñido (máscara en comun/)",
+        "vientre": "procedural (tinte sobre máscara)",
+        "accesorio": "procedural (Canvas)",
+        "glow": "procedural (RadialGradient)",
+        "estela": "procedural (4 trazos)",
+        "particulas": "procedural",
+        "captura": "procedural (destello + anillo + particulasExtra)",
+        "hojasDeReferencia": "idle/movimiento/lobby.png (alternativa si se prefiere todo en sprites)"
+      },
+      "retroceso": {
+        "colorEstela": "#FF963C",
+        "brillo": "argb(70,255,150,60)",
+        "nucleo": "#FFEBD2",
+        "nota": "Igual para todos los aspectos: la estela pasa al naranja reservado.",
+        "hojaPersonaje": "movimiento.png",
+        "fpsMultiplicador": 1.35,
+        "particulasRebobinado": {
+          "forma": "chispa",
+          "colores": [
+            "#F2F7E8",
+            "#FFFFFF",
+            "#C9E3A6"
+          ],
+          "porSegundo": 8,
+          "vidaSeg": [
+            0.25,
+            0.45
+          ],
+          "tamCeldas": [
+            0.15,
+            0.25
+          ],
+          "origen": "cabeza",
+          "direccion": "hacia la cabeza"
+        }
+      },
+      "sprite": {
+        "framePx": 128,
+        "celdasPorFrame": 3.2,
+        "anclaPx": [
+          64,
+          64
+        ]
+      },
+      "archivos": {
+        "carpeta": "diente_leon/",
+        "miniatura": "miniaturas/diente_leon.png",
+        "idle": "idle.png",
+        "movimiento": "movimiento.png",
+        "lobby": "lobby.png",
+        "lobby2x": "lobby@2x.png"
+      },
+      "estadoTienda": "disponible"
+    },
+    {
+      "id": "aurora",
+      "nombre": "Aurora",
+      "rareza": "raro",
+      "precio": 100,
+      "existente": true,
+      "cuerpo": "luciernaga",
+      "desc": "Estela verde azulada, como luces del norte.",
+      "paleta": [
+        "#50EBBE",
+        "#5ADCFF",
+        "#E6FFFA",
+        "#2E7DD1"
+      ],
+      "vientre": "#7FF2D0",
+      "glow": "#5ADCFF",
+      "estela": {
+        "cuerpo": "#50EBBE",
+        "brillo": "#5ADCFF",
+        "nucleo": "#E6FFFA",
+        "alfaBrillo": 70,
+        "anchosCeldas": {
+          "brilloExterior": 1.3,
+          "brilloInterior": 0.85,
+          "cuerpo": 0.48,
+          "nucleo": 0.16
+        },
+        "ondulacionHz": 1.43,
+        "arcoiris": null,
+        "particulas": {
+          "forma": "chispa",
+          "colores": [
+            "#9FFFE6",
+            "#5ADCFF"
+          ],
+          "porSegundo": 8,
+          "vidaSeg": [
+            0.5,
+            0.9
+          ],
+          "tamCeldas": [
+            0.15,
+            0.3
+          ],
+          "velCeldas": [
+            0.3,
+            0.8
+          ],
+          "gravedadCeldas": -0.3,
+          "origen": "estela",
+          "giroGradosSeg": 0
+        },
+        "textura": null,
+        "texturaDesplazPxSeg": 0
+      },
+      "captura": {
+        "tipo": "procedural",
+        "destello": "#E0FFF7",
+        "particulasExtra": {
+          "forma": "cinta",
+          "colores": [
+            "#50EBBE",
+            "#5ADCFF"
+          ],
+          "porSegundo": 0,
+          "vidaSeg": [
+            0.8,
+            1.2
+          ],
+          "tamCeldas": [
+            0.6,
+            1.0
+          ],
+          "velCeldas": [
+            1,
+            3
+          ],
+          "gravedadCeldas": -0.5,
+          "origen": "zona",
+          "giroGradosSeg": 0,
+          "cantidad": 10
+        }
+      },
+      "accesorio": "aurora",
+      "obtencion": {
+        "tipo": "monedas",
+        "monedas": 100,
+        "texto": "100 monedas"
+      },
+      "implementacion": {
+        "cuerpo": "sprites existentes lumi_normal / lumi_dibujando con vientre teñido (máscara en comun/)",
+        "vientre": "procedural (tinte sobre máscara)",
+        "accesorio": "procedural (Canvas)",
+        "glow": "procedural (RadialGradient)",
+        "estela": "procedural (4 trazos)",
+        "particulas": "procedural",
+        "captura": "procedural (destello + anillo + particulasExtra)",
+        "hojasDeReferencia": "idle/movimiento/lobby.png (alternativa si se prefiere todo en sprites)"
+      },
+      "retroceso": {
+        "colorEstela": "#FF963C",
+        "brillo": "argb(70,255,150,60)",
+        "nucleo": "#FFEBD2",
+        "nota": "Igual para todos los aspectos: la estela pasa al naranja reservado.",
+        "hojaPersonaje": "movimiento.png",
+        "fpsMultiplicador": 1.35,
+        "particulasRebobinado": {
+          "forma": "chispa",
+          "colores": [
+            "#50EBBE",
+            "#5ADCFF",
+            "#E6FFFA"
+          ],
+          "porSegundo": 8,
+          "vidaSeg": [
+            0.25,
+            0.45
+          ],
+          "tamCeldas": [
+            0.15,
+            0.25
+          ],
+          "origen": "cabeza",
+          "direccion": "hacia la cabeza"
+        }
+      },
+      "sprite": {
+        "framePx": 128,
+        "celdasPorFrame": 3.2,
+        "anclaPx": [
+          64,
+          64
+        ]
+      },
+      "archivos": {
+        "carpeta": "aurora/",
+        "miniatura": "miniaturas/aurora.png",
+        "idle": "idle.png",
+        "movimiento": "movimiento.png",
+        "lobby": "lobby.png",
+        "lobby2x": "lobby@2x.png"
+      },
+      "estadoTienda": "disponible"
+    },
+    {
+      "id": "luna",
+      "nombre": "Luna",
+      "rareza": "raro",
+      "precio": 120,
+      "existente": true,
+      "cuerpo": "luciernaga",
+      "desc": "Brillo plateado y frío, con una luna creciente a la espalda.",
+      "paleta": [
+        "#C8D7FF",
+        "#AABEFF",
+        "#FFFFFF",
+        "#6F7FBF"
+      ],
+      "vientre": "#DDE6FF",
+      "glow": "#AABEFF",
+      "estela": {
+        "cuerpo": "#C8D7FF",
+        "brillo": "#AABEFF",
+        "nucleo": "#FFFFFF",
+        "alfaBrillo": 70,
+        "anchosCeldas": {
+          "brilloExterior": 1.3,
+          "brilloInterior": 0.85,
+          "cuerpo": 0.48,
+          "nucleo": 0.16
+        },
+        "ondulacionHz": 1.43,
+        "arcoiris": null,
+        "particulas": {
+          "forma": "estrella",
+          "colores": [
+            "#FFFFFF",
+            "#C8D7FF"
+          ],
+          "porSegundo": 6,
+          "vidaSeg": [
+            0.5,
+            1.0
+          ],
+          "tamCeldas": [
+            0.2,
+            0.35
+          ],
+          "velCeldas": [
+            0.1,
+            0.4
+          ],
+          "gravedadCeldas": 0.0,
+          "origen": "estela",
+          "giroGradosSeg": 90
+        },
+        "textura": null,
+        "texturaDesplazPxSeg": 0
+      },
+      "captura": {
+        "tipo": "procedural",
+        "destello": "#EEF2FF",
+        "particulasExtra": {
+          "forma": "estrella",
+          "colores": [
+            "#FFFFFF",
+            "#C8D7FF"
+          ],
+          "porSegundo": 0,
+          "vidaSeg": [
+            0.8,
+            1.3
+          ],
+          "tamCeldas": [
+            0.25,
+            0.5
+          ],
+          "velCeldas": [
+            1,
+            4
+          ],
+          "gravedadCeldas": 0.0,
+          "origen": "zona",
+          "giroGradosSeg": 120,
+          "cantidad": 20
+        }
+      },
+      "accesorio": "luna",
+      "obtencion": {
+        "tipo": "monedas",
+        "monedas": 120,
+        "texto": "120 monedas"
+      },
+      "implementacion": {
+        "cuerpo": "sprites existentes lumi_normal / lumi_dibujando con vientre teñido (máscara en comun/)",
+        "vientre": "procedural (tinte sobre máscara)",
+        "accesorio": "procedural (Canvas)",
+        "glow": "procedural (RadialGradient)",
+        "estela": "procedural (4 trazos)",
+        "particulas": "procedural",
+        "captura": "procedural (destello + anillo + particulasExtra)",
+        "hojasDeReferencia": "idle/movimiento/lobby.png (alternativa si se prefiere todo en sprites)"
+      },
+      "retroceso": {
+        "colorEstela": "#FF963C",
+        "brillo": "argb(70,255,150,60)",
+        "nucleo": "#FFEBD2",
+        "nota": "Igual para todos los aspectos: la estela pasa al naranja reservado.",
+        "hojaPersonaje": "movimiento.png",
+        "fpsMultiplicador": 1.35,
+        "particulasRebobinado": {
+          "forma": "chispa",
+          "colores": [
+            "#C8D7FF",
+            "#AABEFF",
+            "#FFFFFF"
+          ],
+          "porSegundo": 8,
+          "vidaSeg": [
+            0.25,
+            0.45
+          ],
+          "tamCeldas": [
+            0.15,
+            0.25
+          ],
+          "origen": "cabeza",
+          "direccion": "hacia la cabeza"
+        }
+      },
+      "sprite": {
+        "framePx": 128,
+        "celdasPorFrame": 3.2,
+        "anclaPx": [
+          64,
+          64
+        ]
+      },
+      "archivos": {
+        "carpeta": "luna/",
+        "miniatura": "miniaturas/luna.png",
+        "idle": "idle.png",
+        "movimiento": "movimiento.png",
+        "lobby": "lobby.png",
+        "lobby2x": "lobby@2x.png"
+      },
+      "estadoTienda": "disponible"
+    },
+    {
+      "id": "rosa",
+      "nombre": "Rosa",
+      "rareza": "raro",
+      "precio": 150,
+      "existente": true,
+      "cuerpo": "luciernaga",
+      "desc": "Estela rosa con pétalos que giran a su alrededor.",
+      "paleta": [
+        "#FF78C8",
+        "#FF96DC",
+        "#FFEBFA",
+        "#C2407F"
+      ],
+      "vientre": "#FF9AD6",
+      "glow": "#FF96DC",
+      "estela": {
+        "cuerpo": "#FF78C8",
+        "brillo": "#FF96DC",
+        "nucleo": "#FFEBFA",
+        "alfaBrillo": 70,
+        "anchosCeldas": {
+          "brilloExterior": 1.3,
+          "brilloInterior": 0.85,
+          "cuerpo": 0.48,
+          "nucleo": 0.16
+        },
+        "ondulacionHz": 1.43,
+        "arcoiris": null,
+        "particulas": {
+          "forma": "petalo",
+          "colores": [
+            "#FFB3E1",
+            "#FF78C8"
+          ],
+          "porSegundo": 7,
+          "vidaSeg": [
+            0.6,
+            1.0
+          ],
+          "tamCeldas": [
+            0.3,
+            0.45
+          ],
+          "velCeldas": [
+            0.3,
+            1.0
+          ],
+          "gravedadCeldas": 0.6,
+          "origen": "estela",
+          "giroGradosSeg": 160
+        },
+        "textura": null,
+        "texturaDesplazPxSeg": 0
+      },
+      "captura": {
+        "tipo": "procedural",
+        "destello": "#FFEFF8",
+        "particulasExtra": {
+          "forma": "petalo",
+          "colores": [
+            "#FFB3E1",
+            "#FF78C8",
+            "#FFEBFA"
+          ],
+          "porSegundo": 0,
+          "vidaSeg": [
+            0.8,
+            1.4
+          ],
+          "tamCeldas": [
+            0.35,
+            0.6
+          ],
+          "velCeldas": [
+            2,
+            5
+          ],
+          "gravedadCeldas": 1.5,
+          "origen": "zona",
+          "giroGradosSeg": 220,
+          "cantidad": 26
+        }
+      },
+      "accesorio": "rosa",
+      "obtencion": {
+        "tipo": "monedas",
+        "monedas": 150,
+        "texto": "150 monedas"
+      },
+      "implementacion": {
+        "cuerpo": "sprites existentes lumi_normal / lumi_dibujando con vientre teñido (máscara en comun/)",
+        "vientre": "procedural (tinte sobre máscara)",
+        "accesorio": "procedural (Canvas)",
+        "glow": "procedural (RadialGradient)",
+        "estela": "procedural (4 trazos)",
+        "particulas": "procedural",
+        "captura": "procedural (destello + anillo + particulasExtra)",
+        "hojasDeReferencia": "idle/movimiento/lobby.png (alternativa si se prefiere todo en sprites)"
+      },
+      "retroceso": {
+        "colorEstela": "#FF963C",
+        "brillo": "argb(70,255,150,60)",
+        "nucleo": "#FFEBD2",
+        "nota": "Igual para todos los aspectos: la estela pasa al naranja reservado.",
+        "hojaPersonaje": "movimiento.png",
+        "fpsMultiplicador": 1.35,
+        "particulasRebobinado": {
+          "forma": "chispa",
+          "colores": [
+            "#FF78C8",
+            "#FF96DC",
+            "#FFEBFA"
+          ],
+          "porSegundo": 8,
+          "vidaSeg": [
+            0.25,
+            0.45
+          ],
+          "tamCeldas": [
+            0.15,
+            0.25
+          ],
+          "origen": "cabeza",
+          "direccion": "hacia la cabeza"
+        }
+      },
+      "sprite": {
+        "framePx": 128,
+        "celdasPorFrame": 3.2,
+        "anclaPx": [
+          64,
+          64
+        ]
+      },
+      "archivos": {
+        "carpeta": "rosa/",
+        "miniatura": "miniaturas/rosa.png",
+        "idle": "idle.png",
+        "movimiento": "movimiento.png",
+        "lobby": "lobby.png",
+        "lobby2x": "lobby@2x.png"
+      },
+      "estadoTienda": "disponible"
+    },
+    {
+      "id": "violeta",
+      "nombre": "Violeta",
+      "rareza": "raro",
+      "precio": 150,
+      "existente": true,
+      "cuerpo": "luciernaga",
+      "desc": "Luz violeta intensa con un anillo de chispas.",
+      "paleta": [
+        "#B478FF",
+        "#C896FF",
+        "#F5EBFF",
+        "#6A3FC2"
+      ],
+      "vientre": "#C99BFF",
+      "glow": "#C896FF",
+      "estela": {
+        "cuerpo": "#B478FF",
+        "brillo": "#C896FF",
+        "nucleo": "#F5EBFF",
+        "alfaBrillo": 70,
+        "anchosCeldas": {
+          "brilloExterior": 1.3,
+          "brilloInterior": 0.85,
+          "cuerpo": 0.48,
+          "nucleo": 0.16
+        },
+        "ondulacionHz": 1.43,
+        "arcoiris": null,
+        "particulas": {
+          "forma": "chispa",
+          "colores": [
+            "#E2CCFF",
+            "#B478FF"
+          ],
+          "porSegundo": 10,
+          "vidaSeg": [
+            0.4,
+            0.7
+          ],
+          "tamCeldas": [
+            0.15,
+            0.3
+          ],
+          "velCeldas": [
+            0.5,
+            1.2
+          ],
+          "gravedadCeldas": 0.0,
+          "origen": "estela",
+          "giroGradosSeg": 0
+        },
+        "textura": null,
+        "texturaDesplazPxSeg": 0
+      },
+      "captura": {
+        "tipo": "procedural",
+        "destello": "#F3EAFF",
+        "particulasExtra": {
+          "forma": "anillo",
+          "colores": [
+            "#C896FF"
+          ],
+          "porSegundo": 0,
+          "vidaSeg": [
+            0.6,
+            0.6
+          ],
+          "tamCeldas": [
+            1.0,
+            6.0
+          ],
+          "velCeldas": [
+            0,
+            0
+          ],
+          "gravedadCeldas": 0,
+          "origen": "zona",
+          "giroGradosSeg": 0,
+          "cantidad": 2
+        }
+      },
+      "accesorio": "violeta",
+      "obtencion": {
+        "tipo": "monedas",
+        "monedas": 150,
+        "texto": "150 monedas"
+      },
+      "implementacion": {
+        "cuerpo": "sprites existentes lumi_normal / lumi_dibujando con vientre teñido (máscara en comun/)",
+        "vientre": "procedural (tinte sobre máscara)",
+        "accesorio": "procedural (Canvas)",
+        "glow": "procedural (RadialGradient)",
+        "estela": "procedural (4 trazos)",
+        "particulas": "procedural",
+        "captura": "procedural (destello + anillo + particulasExtra)",
+        "hojasDeReferencia": "idle/movimiento/lobby.png (alternativa si se prefiere todo en sprites)"
+      },
+      "retroceso": {
+        "colorEstela": "#FF963C",
+        "brillo": "argb(70,255,150,60)",
+        "nucleo": "#FFEBD2",
+        "nota": "Igual para todos los aspectos: la estela pasa al naranja reservado.",
+        "hojaPersonaje": "movimiento.png",
+        "fpsMultiplicador": 1.35,
+        "particulasRebobinado": {
+          "forma": "chispa",
+          "colores": [
+            "#B478FF",
+            "#C896FF",
+            "#F5EBFF"
+          ],
+          "porSegundo": 8,
+          "vidaSeg": [
+            0.25,
+            0.45
+          ],
+          "tamCeldas": [
+            0.15,
+            0.25
+          ],
+          "origen": "cabeza",
+          "direccion": "hacia la cabeza"
+        }
+      },
+      "sprite": {
+        "framePx": 128,
+        "celdasPorFrame": 3.2,
+        "anclaPx": [
+          64,
+          64
+        ]
+      },
+      "archivos": {
+        "carpeta": "violeta/",
+        "miniatura": "miniaturas/violeta.png",
+        "idle": "idle.png",
+        "movimiento": "movimiento.png",
+        "lobby": "lobby.png",
+        "lobby2x": "lobby@2x.png"
+      },
+      "estadoTienda": "disponible"
+    },
+    {
+      "id": "brasa_azul",
+      "nombre": "Chispa de brasa azul",
+      "rareza": "raro",
+      "precio": 200,
+      "cuerpo": "luciernaga",
+      "desc": "Una llama azul que no quema: el fuego frío de la noche de lluvia.",
+      "paleta": [
+        "#4F8BFF",
+        "#7FB2FF",
+        "#E8F1FF",
+        "#2340B8"
+      ],
+      "vientre": "#6FA3FF",
+      "glow": "#7FB2FF",
+      "estela": {
+        "cuerpo": "#4F8BFF",
+        "brillo": "#7FB2FF",
+        "nucleo": "#E8F1FF",
+        "alfaBrillo": 70,
+        "anchosCeldas": {
+          "brilloExterior": 1.3,
+          "brilloInterior": 0.85,
+          "cuerpo": 0.48,
+          "nucleo": 0.16
+        },
+        "ondulacionHz": 1.43,
+        "arcoiris": null,
+        "particulas": {
+          "forma": "brasa",
+          "colores": [
+            "#9CC4FF",
+            "#4F8BFF",
+            "#FFFFFF"
+          ],
+          "porSegundo": 14,
+          "vidaSeg": [
+            0.4,
+            0.8
+          ],
+          "tamCeldas": [
+            0.12,
+            0.25
+          ],
+          "velCeldas": [
+            0.5,
+            1.5
+          ],
+          "gravedadCeldas": -2.5,
+          "origen": "estela",
+          "giroGradosSeg": 0
+        },
+        "textura": "estela_textura.png",
+        "texturaDesplazPxSeg": 60
+      },
+      "captura": {
+        "tipo": "procedural",
+        "destello": "#E3EEFF",
+        "particulasExtra": {
+          "forma": "brasa",
+          "colores": [
+            "#9CC4FF",
+            "#4F8BFF",
+            "#FFFFFF"
+          ],
+          "porSegundo": 0,
+          "vidaSeg": [
+            0.6,
+            1.1
+          ],
+          "tamCeldas": [
+            0.15,
+            0.3
+          ],
+          "velCeldas": [
+            2,
+            7
+          ],
+          "gravedadCeldas": -3.0,
+          "origen": "zona",
+          "giroGradosSeg": 0,
+          "cantidad": 40
+        }
+      },
+      "accesorio": "brasa_azul",
+      "obtencion": {
+        "tipo": "monedas",
+        "monedas": 200,
+        "texto": "200 monedas"
+      },
+      "implementacion": {
+        "cuerpo": "sprites existentes lumi_normal / lumi_dibujando con vientre teñido (máscara en comun/)",
+        "vientre": "procedural (tinte sobre máscara)",
+        "accesorio": "procedural (Canvas)",
+        "glow": "procedural (RadialGradient)",
+        "estela": "procedural (4 trazos) + textura BitmapShader",
+        "particulas": "procedural",
+        "captura": "procedural (destello + anillo + particulasExtra)",
+        "hojasDeReferencia": "idle/movimiento/lobby.png (alternativa si se prefiere todo en sprites)"
+      },
+      "retroceso": {
+        "colorEstela": "#FF963C",
+        "brillo": "argb(70,255,150,60)",
+        "nucleo": "#FFEBD2",
+        "nota": "Igual para todos los aspectos: la estela pasa al naranja reservado.",
+        "hojaPersonaje": "movimiento.png",
+        "fpsMultiplicador": 1.35,
+        "particulasRebobinado": {
+          "forma": "chispa",
+          "colores": [
+            "#4F8BFF",
+            "#7FB2FF",
+            "#E8F1FF"
+          ],
+          "porSegundo": 8,
+          "vidaSeg": [
+            0.25,
+            0.45
+          ],
+          "tamCeldas": [
+            0.15,
+            0.25
+          ],
+          "origen": "cabeza",
+          "direccion": "hacia la cabeza"
+        }
+      },
+      "sprite": {
+        "framePx": 128,
+        "celdasPorFrame": 3.2,
+        "anclaPx": [
+          64,
+          64
+        ]
+      },
+      "archivos": {
+        "carpeta": "brasa_azul/",
+        "miniatura": "miniaturas/brasa_azul.png",
+        "idle": "idle.png",
+        "movimiento": "movimiento.png",
+        "lobby": "lobby.png",
+        "lobby2x": "lobby@2x.png",
+        "estelaTextura": "estela_textura.png"
+      },
+      "estadoTienda": "disponible"
+    },
+    {
+      "id": "arcoiris",
+      "nombre": "Arcoíris",
+      "rareza": "raro",
+      "precio": 250,
+      "existente": true,
+      "cuerpo": "luciernaga",
+      "desc": "La estela cambia de color mientras dibujas (sin pasar por el naranja del retroceso).",
+      "paleta": [
+        "#FF5A7A",
+        "#FFE94A",
+        "#5AE68C",
+        "#4FC3FF",
+        "#B478FF"
+      ],
+      "vientre": "arcoiris",
+      "glow": "#FFFFFF",
+      "estela": {
+        "cuerpo": "arcoiris",
+        "brillo": "arcoiris",
+        "nucleo": "#FFFFFF",
+        "alfaBrillo": 70,
+        "anchosCeldas": {
+          "brilloExterior": 1.3,
+          "brilloInterior": 0.85,
+          "cuerpo": 0.48,
+          "nucleo": 0.16
+        },
+        "ondulacionHz": 1.43,
+        "arcoiris": {
+          "gradosPorSegundo": 90,
+          "saturacion": 0.65,
+          "valor": 1.0,
+          "saltarTono": [
+            12,
+            40
+          ],
+          "formula": "h = (44 + (animT*90) % 328) % 360  // recorre 44°→360°→12° y salta la franja naranja (12–40°) con margen"
+        },
+        "particulas": {
+          "forma": "chispa",
+          "colores": [
+            "arcoiris"
+          ],
+          "porSegundo": 10,
+          "vidaSeg": [
+            0.4,
+            0.8
+          ],
+          "tamCeldas": [
+            0.15,
+            0.3
+          ],
+          "velCeldas": [
+            0.4,
+            1.0
+          ],
+          "gravedadCeldas": 0.0,
+          "origen": "estela",
+          "giroGradosSeg": 0
+        },
+        "textura": null,
+        "texturaDesplazPxSeg": 0
+      },
+      "captura": {
+        "tipo": "procedural",
+        "destello": "#FFFFFF",
+        "particulasExtra": {
+          "forma": "chispa",
+          "colores": [
+            "arcoiris"
+          ],
+          "porSegundo": 0,
+          "vidaSeg": [
+            0.6,
+            1.0
+          ],
+          "tamCeldas": [
+            0.2,
+            0.4
+          ],
+          "velCeldas": [
+            2,
+            6
+          ],
+          "gravedadCeldas": 1.0,
+          "origen": "zona",
+          "giroGradosSeg": 0,
+          "cantidad": 36
+        }
+      },
+      "accesorio": "arcoiris",
+      "obtencion": {
+        "tipo": "monedas",
+        "monedas": 250,
+        "texto": "250 monedas"
+      },
+      "implementacion": {
+        "cuerpo": "sprites existentes lumi_normal / lumi_dibujando con vientre teñido (máscara en comun/)",
+        "vientre": "procedural (tinte sobre máscara)",
+        "accesorio": "procedural (Canvas)",
+        "glow": "procedural (RadialGradient)",
+        "estela": "procedural (4 trazos)",
+        "particulas": "procedural",
+        "captura": "procedural (destello + anillo + particulasExtra)",
+        "hojasDeReferencia": "idle/movimiento/lobby.png (alternativa si se prefiere todo en sprites)"
+      },
+      "retroceso": {
+        "colorEstela": "#FF963C",
+        "brillo": "argb(70,255,150,60)",
+        "nucleo": "#FFEBD2",
+        "nota": "Igual para todos los aspectos: la estela pasa al naranja reservado.",
+        "hojaPersonaje": "movimiento.png",
+        "fpsMultiplicador": 1.35,
+        "particulasRebobinado": {
+          "forma": "chispa",
+          "colores": [
+            "#FF5A7A",
+            "#FFE94A",
+            "#5AE68C"
+          ],
+          "porSegundo": 8,
+          "vidaSeg": [
+            0.25,
+            0.45
+          ],
+          "tamCeldas": [
+            0.15,
+            0.25
+          ],
+          "origen": "cabeza",
+          "direccion": "hacia la cabeza"
+        }
+      },
+      "sprite": {
+        "framePx": 128,
+        "celdasPorFrame": 3.2,
+        "anclaPx": [
+          64,
+          64
+        ]
+      },
+      "archivos": {
+        "carpeta": "arcoiris/",
+        "miniatura": "miniaturas/arcoiris.png",
+        "idle": "idle.png",
+        "movimiento": "movimiento.png",
+        "lobby": "lobby.png",
+        "lobby2x": "lobby@2x.png"
+      },
+      "estadoTienda": "disponible"
+    },
+    {
+      "id": "estrella_fugaz",
+      "nombre": "Estrella fugaz",
+      "rareza": "epico",
+      "precio": 600,
+      "anuncios": 5,
+      "cuerpo": "estrella",
+      "desc": "Lumi se vuelve una estrella con cola de cometa. Pide un deseo al cerrar.",
+      "paleta": [
+        "#FFFFFF",
+        "#CFE6FF",
+        "#7FB8FF",
+        "#FFF6B0",
+        "#3F6FD8"
+      ],
+      "glow": "#CFE6FF",
+      "estela": {
+        "cuerpo": "#9FCBFF",
+        "brillo": "#CFE6FF",
+        "nucleo": "#FFFFFF",
+        "alfaBrillo": 70,
+        "anchosCeldas": {
+          "brilloExterior": 1.5,
+          "brilloInterior": 0.95,
+          "cuerpo": 0.5,
+          "nucleo": 0.18
+        },
+        "ondulacionHz": 1.43,
+        "arcoiris": null,
+        "particulas": {
+          "forma": "estrella",
+          "colores": [
+            "#FFFFFF",
+            "#FFF6B0",
+            "#CFE6FF"
+          ],
+          "porSegundo": 16,
+          "vidaSeg": [
+            0.4,
+            0.9
+          ],
+          "tamCeldas": [
+            0.2,
+            0.4
+          ],
+          "velCeldas": [
+            0.2,
+            0.8
+          ],
+          "gravedadCeldas": 0.0,
+          "origen": "estela",
+          "giroGradosSeg": 180
+        },
+        "textura": "estela_textura.png",
+        "texturaDesplazPxSeg": 120
+      },
+      "captura": {
+        "tipo": "sprite",
+        "sprite": "captura.png",
+        "frames": 12,
+        "fps": 24,
+        "tamCeldas": 10,
+        "destello": "#EEF6FF"
+      },
+      "accesorio": null,
+      "obtencion": {
+        "tipo": "monedas+anuncios",
+        "monedas": 600,
+        "anuncios": 5,
+        "texto": "600 monedas + 5 anuncios",
+        "mientrasNoHayaAnuncios": "Mostrar como «Próximamente» (bloqueado); ver LEEME.md"
+      },
+      "implementacion": {
+        "cuerpo": "sprite (idle/movimiento/lobby)",
+        "glow": "procedural (RadialGradient)",
+        "estela": "procedural (brillos) + textura BitmapShader (cuerpo)",
+        "particulas": "procedural (formas simples) ",
+        "captura": "sprite captura.png (12 fotogramas, 24 fps, una vez)"
+      },
+      "retroceso": {
+        "colorEstela": "#FF963C",
+        "brillo": "argb(70,255,150,60)",
+        "nucleo": "#FFEBD2",
+        "nota": "Igual para todos los aspectos: la estela pasa al naranja reservado.",
+        "hojaPersonaje": "movimiento.png",
+        "fpsMultiplicador": 1.35,
+        "particulasRebobinado": {
+          "forma": "chispa",
+          "colores": [
+            "#FFFFFF",
+            "#CFE6FF",
+            "#7FB8FF"
+          ],
+          "porSegundo": 8,
+          "vidaSeg": [
+            0.25,
+            0.45
+          ],
+          "tamCeldas": [
+            0.15,
+            0.25
+          ],
+          "origen": "cabeza",
+          "direccion": "hacia la cabeza"
+        }
+      },
+      "sprite": {
+        "framePx": 128,
+        "celdasPorFrame": 3.2,
+        "anclaPx": [
+          64,
+          64
+        ]
+      },
+      "archivos": {
+        "carpeta": "estrella_fugaz/",
+        "miniatura": "miniaturas/estrella_fugaz.png",
+        "idle": "idle.png",
+        "movimiento": "movimiento.png",
+        "lobby": "lobby.png",
+        "lobby2x": "lobby@2x.png",
+        "estelaTextura": "estela_textura.png",
+        "captura": "captura.png"
+      },
+      "estadoTienda": "proximamente",
+      "textoTienda": "Próximamente"
+    },
+    {
+      "id": "colibri",
+      "nombre": "Colibrí de luz",
+      "rareza": "epico",
+      "precio": 750,
+      "anuncios": 6,
+      "cuerpo": "colibri",
+      "desc": "Un colibrí que liba la luz de los recuerdos y deja una cinta de dos colores.",
+      "paleta": [
+        "#2EE6C5",
+        "#3FD17A",
+        "#FF4FA3",
+        "#B8FFF0",
+        "#FFFFFF"
+      ],
+      "glow": "#7FFFE6",
+      "estela": {
+        "cuerpo": "#2EE6C5",
+        "brillo": "#7FFFE6",
+        "nucleo": "#FFFFFF",
+        "alfaBrillo": 70,
+        "anchosCeldas": {
+          "brilloExterior": 1.3,
+          "brilloInterior": 0.85,
+          "cuerpo": 0.48,
+          "nucleo": 0.16
+        },
+        "ondulacionHz": 1.43,
+        "arcoiris": null,
+        "particulas": {
+          "forma": "pluma",
+          "colores": [
+            "#2EE6C5",
+            "#FF4FA3",
+            "#B8FFF0"
+          ],
+          "porSegundo": 9,
+          "vidaSeg": [
+            0.6,
+            1.0
+          ],
+          "tamCeldas": [
+            0.3,
+            0.5
+          ],
+          "velCeldas": [
+            0.3,
+            1.0
+          ],
+          "gravedadCeldas": 0.5,
+          "origen": "estela",
+          "giroGradosSeg": 120
+        },
+        "textura": "estela_textura.png",
+        "texturaDesplazPxSeg": 90
+      },
+      "captura": {
+        "tipo": "sprite",
+        "sprite": "captura.png",
+        "frames": 12,
+        "fps": 24,
+        "tamCeldas": 10,
+        "destello": "#E6FFF8"
+      },
+      "accesorio": null,
+      "obtencion": {
+        "tipo": "monedas+anuncios",
+        "monedas": 750,
+        "anuncios": 6,
+        "texto": "750 monedas + 6 anuncios",
+        "mientrasNoHayaAnuncios": "Mostrar como «Próximamente» (bloqueado); ver LEEME.md"
+      },
+      "implementacion": {
+        "cuerpo": "sprite (idle/movimiento/lobby)",
+        "glow": "procedural (RadialGradient)",
+        "estela": "procedural (brillos) + textura BitmapShader (cuerpo)",
+        "particulas": "procedural (formas simples) ",
+        "captura": "sprite captura.png (12 fotogramas, 24 fps, una vez)"
+      },
+      "retroceso": {
+        "colorEstela": "#FF963C",
+        "brillo": "argb(70,255,150,60)",
+        "nucleo": "#FFEBD2",
+        "nota": "Igual para todos los aspectos: la estela pasa al naranja reservado.",
+        "hojaPersonaje": "movimiento.png",
+        "fpsMultiplicador": 1.35,
+        "particulasRebobinado": {
+          "forma": "chispa",
+          "colores": [
+            "#2EE6C5",
+            "#3FD17A",
+            "#FF4FA3"
+          ],
+          "porSegundo": 8,
+          "vidaSeg": [
+            0.25,
+            0.45
+          ],
+          "tamCeldas": [
+            0.15,
+            0.25
+          ],
+          "origen": "cabeza",
+          "direccion": "hacia la cabeza"
+        }
+      },
+      "sprite": {
+        "framePx": 128,
+        "celdasPorFrame": 3.2,
+        "anclaPx": [
+          64,
+          64
+        ]
+      },
+      "archivos": {
+        "carpeta": "colibri/",
+        "miniatura": "miniaturas/colibri.png",
+        "idle": "idle.png",
+        "movimiento": "movimiento.png",
+        "lobby": "lobby.png",
+        "lobby2x": "lobby@2x.png",
+        "estelaTextura": "estela_textura.png",
+        "captura": "captura.png"
+      },
+      "estadoTienda": "proximamente",
+      "textoTienda": "Próximamente"
+    },
+    {
+      "id": "mariposa_vitral",
+      "nombre": "Mariposa de vitral",
+      "rareza": "epico",
+      "precio": 800,
+      "anuncios": 6,
+      "cuerpo": "mariposa",
+      "desc": "Alas de vidrio de colores como el vitral sumergido; deja esquirlas de luz.",
+      "paleta": [
+        "#3D7BFF",
+        "#8E5BFF",
+        "#2ED3C6",
+        "#FFE94A",
+        "#1B1530"
+      ],
+      "glow": "#9FB8FF",
+      "estela": {
+        "cuerpo": "#6F8CFF",
+        "brillo": "#9FB8FF",
+        "nucleo": "#FFFFFF",
+        "alfaBrillo": 70,
+        "anchosCeldas": {
+          "brilloExterior": 1.3,
+          "brilloInterior": 0.85,
+          "cuerpo": 0.48,
+          "nucleo": 0.16
+        },
+        "ondulacionHz": 1.43,
+        "arcoiris": null,
+        "particulas": {
+          "forma": "esquirla",
+          "colores": [
+            "#3D7BFF",
+            "#8E5BFF",
+            "#2ED3C6",
+            "#FFE94A"
+          ],
+          "porSegundo": 10,
+          "vidaSeg": [
+            0.5,
+            1.0
+          ],
+          "tamCeldas": [
+            0.25,
+            0.4
+          ],
+          "velCeldas": [
+            0.3,
+            1.0
+          ],
+          "gravedadCeldas": 1.0,
+          "origen": "estela",
+          "giroGradosSeg": 240
+        },
+        "textura": "estela_textura.png",
+        "texturaDesplazPxSeg": 70
+      },
+      "captura": {
+        "tipo": "sprite",
+        "sprite": "captura.png",
+        "frames": 12,
+        "fps": 24,
+        "tamCeldas": 11,
+        "destello": "#EEF0FF"
+      },
+      "accesorio": null,
+      "obtencion": {
+        "tipo": "monedas+anuncios",
+        "monedas": 800,
+        "anuncios": 6,
+        "texto": "800 monedas + 6 anuncios",
+        "mientrasNoHayaAnuncios": "Mostrar como «Próximamente» (bloqueado); ver LEEME.md"
+      },
+      "implementacion": {
+        "cuerpo": "sprite (idle/movimiento/lobby)",
+        "glow": "procedural (RadialGradient)",
+        "estela": "procedural (brillos) + textura BitmapShader (cuerpo)",
+        "particulas": "procedural (formas simples) ",
+        "captura": "sprite captura.png (12 fotogramas, 24 fps, una vez)"
+      },
+      "retroceso": {
+        "colorEstela": "#FF963C",
+        "brillo": "argb(70,255,150,60)",
+        "nucleo": "#FFEBD2",
+        "nota": "Igual para todos los aspectos: la estela pasa al naranja reservado.",
+        "hojaPersonaje": "movimiento.png",
+        "fpsMultiplicador": 1.35,
+        "particulasRebobinado": {
+          "forma": "chispa",
+          "colores": [
+            "#3D7BFF",
+            "#8E5BFF",
+            "#2ED3C6"
+          ],
+          "porSegundo": 8,
+          "vidaSeg": [
+            0.25,
+            0.45
+          ],
+          "tamCeldas": [
+            0.15,
+            0.25
+          ],
+          "origen": "cabeza",
+          "direccion": "hacia la cabeza"
+        }
+      },
+      "sprite": {
+        "framePx": 128,
+        "celdasPorFrame": 3.2,
+        "anclaPx": [
+          64,
+          64
+        ]
+      },
+      "archivos": {
+        "carpeta": "mariposa_vitral/",
+        "miniatura": "miniaturas/mariposa_vitral.png",
+        "idle": "idle.png",
+        "movimiento": "movimiento.png",
+        "lobby": "lobby.png",
+        "lobby2x": "lobby@2x.png",
+        "estelaTextura": "estela_textura.png",
+        "captura": "captura.png"
+      },
+      "estadoTienda": "proximamente",
+      "textoTienda": "Próximamente"
+    },
+    {
+      "id": "medusa",
+      "nombre": "Medusa de luz",
+      "rareza": "epico",
+      "precio": 900,
+      "anuncios": 8,
+      "cuerpo": "medusa",
+      "desc": "Flota como en el fondo del mar de la noche de lluvia, con tentáculos bioluminiscentes.",
+      "paleta": [
+        "#6EF2FF",
+        "#FF8AD8",
+        "#B9A6FF",
+        "#FFFFFF",
+        "#2A2F7A"
+      ],
+      "glow": "#8AF4FF",
+      "estela": {
+        "cuerpo": "#6EF2FF",
+        "brillo": "#B9A6FF",
+        "nucleo": "#FFFFFF",
+        "alfaBrillo": 70,
+        "anchosCeldas": {
+          "brilloExterior": 1.3,
+          "brilloInterior": 0.85,
+          "cuerpo": 0.48,
+          "nucleo": 0.16
+        },
+        "ondulacionHz": 1.43,
+        "arcoiris": null,
+        "particulas": {
+          "forma": "burbuja",
+          "colores": [
+            "#6EF2FF",
+            "#FF8AD8",
+            "#FFFFFF"
+          ],
+          "porSegundo": 10,
+          "vidaSeg": [
+            0.6,
+            1.2
+          ],
+          "tamCeldas": [
+            0.2,
+            0.45
+          ],
+          "velCeldas": [
+            0.2,
+            0.6
+          ],
+          "gravedadCeldas": -1.2,
+          "origen": "estela",
+          "giroGradosSeg": 0
+        },
+        "textura": "estela_textura.png",
+        "texturaDesplazPxSeg": 50
+      },
+      "captura": {
+        "tipo": "sprite",
+        "sprite": "captura.png",
+        "frames": 12,
+        "fps": 24,
+        "tamCeldas": 12,
+        "destello": "#E8FDFF"
+      },
+      "accesorio": null,
+      "obtencion": {
+        "tipo": "monedas+anuncios",
+        "monedas": 900,
+        "anuncios": 8,
+        "texto": "900 monedas + 8 anuncios",
+        "mientrasNoHayaAnuncios": "Mostrar como «Próximamente» (bloqueado); ver LEEME.md"
+      },
+      "implementacion": {
+        "cuerpo": "sprite (idle/movimiento/lobby)",
+        "glow": "procedural (RadialGradient)",
+        "estela": "procedural (brillos) + textura BitmapShader (cuerpo)",
+        "particulas": "procedural (formas simples) ",
+        "captura": "sprite captura.png (12 fotogramas, 24 fps, una vez)"
+      },
+      "retroceso": {
+        "colorEstela": "#FF963C",
+        "brillo": "argb(70,255,150,60)",
+        "nucleo": "#FFEBD2",
+        "nota": "Igual para todos los aspectos: la estela pasa al naranja reservado.",
+        "hojaPersonaje": "movimiento.png",
+        "fpsMultiplicador": 1.35,
+        "particulasRebobinado": {
+          "forma": "chispa",
+          "colores": [
+            "#6EF2FF",
+            "#FF8AD8",
+            "#B9A6FF"
+          ],
+          "porSegundo": 8,
+          "vidaSeg": [
+            0.25,
+            0.45
+          ],
+          "tamCeldas": [
+            0.15,
+            0.25
+          ],
+          "origen": "cabeza",
+          "direccion": "hacia la cabeza"
+        }
+      },
+      "sprite": {
+        "framePx": 128,
+        "celdasPorFrame": 3.2,
+        "anclaPx": [
+          64,
+          64
+        ]
+      },
+      "archivos": {
+        "carpeta": "medusa/",
+        "miniatura": "miniaturas/medusa.png",
+        "idle": "idle.png",
+        "movimiento": "movimiento.png",
+        "lobby": "lobby.png",
+        "lobby2x": "lobby@2x.png",
+        "estelaTextura": "estela_textura.png",
+        "captura": "captura.png"
+      },
+      "estadoTienda": "proximamente",
+      "textoTienda": "Próximamente"
+    },
+    {
+      "id": "fenix_alba",
+      "nombre": "Fénix del amanecer",
+      "rareza": "legendario",
+      "paquete": "Paquete Fénix",
+      "precioReal": "US$ 2,99",
+      "cuerpo": "fenix",
+      "desc": "Renace de la última luz y vuela con alas de alba: crema, limón y rosa.",
+      "paleta": [
+        "#FFFFFF",
+        "#FFF3B0",
+        "#FFE94A",
+        "#FF8FC7",
+        "#C9A2FF"
+      ],
+      "glow": "#FFE0F0",
+      "estela": {
+        "cuerpo": "#FFB8DD",
+        "brillo": "#FFE0F0",
+        "nucleo": "#FFFFFF",
+        "alfaBrillo": 70,
+        "anchosCeldas": {
+          "brilloExterior": 1.6,
+          "brilloInterior": 1.0,
+          "cuerpo": 0.52,
+          "nucleo": 0.18
+        },
+        "ondulacionHz": 1.43,
+        "arcoiris": null,
+        "particulas": {
+          "forma": "pluma",
+          "colores": [
+            "#FFF3B0",
+            "#FF8FC7",
+            "#C9A2FF",
+            "#FFFFFF"
+          ],
+          "porSegundo": 12,
+          "vidaSeg": [
+            0.7,
+            1.3
+          ],
+          "tamCeldas": [
+            0.35,
+            0.6
+          ],
+          "velCeldas": [
+            0.3,
+            1.0
+          ],
+          "gravedadCeldas": 0.6,
+          "origen": "estela",
+          "giroGradosSeg": 90
+        },
+        "textura": "estela_textura.png",
+        "texturaDesplazPxSeg": 80
+      },
+      "captura": {
+        "tipo": "sprite",
+        "sprite": "captura.png",
+        "frames": 12,
+        "fps": 24,
+        "tamCeldas": 13,
+        "destello": "#FFF4FA"
+      },
+      "accesorio": null,
+      "obtencion": {
+        "tipo": "paquete",
+        "paquete": "Paquete Fénix",
+        "precioReal": "US$ 2,99",
+        "texto": "Paquete Fénix (US$ 2,99)"
+      },
+      "implementacion": {
+        "cuerpo": "sprite (idle/movimiento/lobby)",
+        "glow": "procedural (RadialGradient)",
+        "estela": "procedural (brillos) + textura BitmapShader (cuerpo)",
+        "particulas": "procedural (formas simples) ",
+        "captura": "sprite captura.png (12 fotogramas, 24 fps, una vez)"
+      },
+      "retroceso": {
+        "colorEstela": "#FF963C",
+        "brillo": "argb(70,255,150,60)",
+        "nucleo": "#FFEBD2",
+        "nota": "Igual para todos los aspectos: la estela pasa al naranja reservado.",
+        "hojaPersonaje": "movimiento.png",
+        "fpsMultiplicador": 1.35,
+        "particulasRebobinado": {
+          "forma": "chispa",
+          "colores": [
+            "#FFFFFF",
+            "#FFF3B0",
+            "#FFE94A"
+          ],
+          "porSegundo": 8,
+          "vidaSeg": [
+            0.25,
+            0.45
+          ],
+          "tamCeldas": [
+            0.15,
+            0.25
+          ],
+          "origen": "cabeza",
+          "direccion": "hacia la cabeza"
+        }
+      },
+      "sprite": {
+        "framePx": 128,
+        "celdasPorFrame": 3.2,
+        "anclaPx": [
+          64,
+          64
+        ]
+      },
+      "archivos": {
+        "carpeta": "fenix_alba/",
+        "miniatura": "miniaturas/fenix_alba.png",
+        "idle": "idle.png",
+        "movimiento": "movimiento.png",
+        "lobby": "lobby.png",
+        "lobby2x": "lobby@2x.png",
+        "estelaTextura": "estela_textura.png",
+        "captura": "captura.png"
+      },
+      "estadoTienda": "proximamente",
+      "textoTienda": "Próximamente"
+    },
+    {
+      "id": "dragon_luz",
+      "nombre": "Dragón de luz",
+      "rareza": "legendario",
+      "paquete": "Paquete Dragón",
+      "precioReal": "US$ 2,99",
+      "cuerpo": "dragon",
+      "desc": "El dragón del nivel 28: los recuerdos recuperados hechos escamas de oro y cian.",
+      "paleta": [
+        "#FFD95A",
+        "#FFF6C8",
+        "#7FE7FF",
+        "#3FA9FF",
+        "#FFFFFF"
+      ],
+      "glow": "#FFF0A0",
+      "estela": {
+        "cuerpo": "#FFD95A",
+        "brillo": "#BFF3FF",
+        "nucleo": "#FFFFFF",
+        "alfaBrillo": 70,
+        "anchosCeldas": {
+          "brilloExterior": 1.7,
+          "brilloInterior": 1.05,
+          "cuerpo": 0.56,
+          "nucleo": 0.2
+        },
+        "ondulacionHz": 1.43,
+        "arcoiris": null,
+        "particulas": {
+          "forma": "escama",
+          "colores": [
+            "#FFD95A",
+            "#7FE7FF",
+            "#FFF6C8"
+          ],
+          "porSegundo": 12,
+          "vidaSeg": [
+            0.6,
+            1.1
+          ],
+          "tamCeldas": [
+            0.3,
+            0.5
+          ],
+          "velCeldas": [
+            0.2,
+            0.8
+          ],
+          "gravedadCeldas": 0.2,
+          "origen": "estela",
+          "giroGradosSeg": 60
+        },
+        "textura": "estela_textura.png",
+        "texturaDesplazPxSeg": 100
+      },
+      "captura": {
+        "tipo": "sprite",
+        "sprite": "captura.png",
+        "frames": 12,
+        "fps": 24,
+        "tamCeldas": 14,
+        "destello": "#FFFBE0"
+      },
+      "accesorio": null,
+      "obtencion": {
+        "tipo": "paquete",
+        "paquete": "Paquete Dragón",
+        "precioReal": "US$ 2,99",
+        "texto": "Paquete Dragón (US$ 2,99)"
+      },
+      "implementacion": {
+        "cuerpo": "sprite (idle/movimiento/lobby)",
+        "glow": "procedural (RadialGradient)",
+        "estela": "procedural (brillos) + textura BitmapShader (cuerpo)",
+        "particulas": "procedural (formas simples) ",
+        "captura": "sprite captura.png (12 fotogramas, 24 fps, una vez)"
+      },
+      "retroceso": {
+        "colorEstela": "#FF963C",
+        "brillo": "argb(70,255,150,60)",
+        "nucleo": "#FFEBD2",
+        "nota": "Igual para todos los aspectos: la estela pasa al naranja reservado.",
+        "hojaPersonaje": "movimiento.png",
+        "fpsMultiplicador": 1.35,
+        "particulasRebobinado": {
+          "forma": "chispa",
+          "colores": [
+            "#FFD95A",
+            "#FFF6C8",
+            "#7FE7FF"
+          ],
+          "porSegundo": 8,
+          "vidaSeg": [
+            0.25,
+            0.45
+          ],
+          "tamCeldas": [
+            0.15,
+            0.25
+          ],
+          "origen": "cabeza",
+          "direccion": "hacia la cabeza"
+        }
+      },
+      "sprite": {
+        "framePx": 128,
+        "celdasPorFrame": 3.2,
+        "anclaPx": [
+          64,
+          64
+        ]
+      },
+      "archivos": {
+        "carpeta": "dragon_luz/",
+        "miniatura": "miniaturas/dragon_luz.png",
+        "idle": "idle.png",
+        "movimiento": "movimiento.png",
+        "lobby": "lobby.png",
+        "lobby2x": "lobby@2x.png",
+        "estelaTextura": "estela_textura.png",
+        "captura": "captura.png"
+      },
+      "estadoTienda": "proximamente",
+      "textoTienda": "Próximamente"
+    },
+    {
+      "id": "ciervo_estelar",
+      "nombre": "Ciervo de las estrellas",
+      "rareza": "legendario",
+      "paquete": "Paquete Constelación",
+      "precioReal": "US$ 2,99",
+      "cuerpo": "ciervo",
+      "desc": "Una constelación que despierta: el guardián del cielo de los recuerdos.",
+      "paleta": [
+        "#0F1E5A",
+        "#3B6BFF",
+        "#9FC2FF",
+        "#FFFFFF",
+        "#FFE94A"
+      ],
+      "glow": "#9FC2FF",
+      "estela": {
+        "cuerpo": "#6F95FF",
+        "brillo": "#9FC2FF",
+        "nucleo": "#FFFFFF",
+        "alfaBrillo": 70,
+        "anchosCeldas": {
+          "brilloExterior": 1.6,
+          "brilloInterior": 1.0,
+          "cuerpo": 0.45,
+          "nucleo": 0.16
+        },
+        "ondulacionHz": 1.43,
+        "arcoiris": null,
+        "particulas": {
+          "forma": "estrella",
+          "colores": [
+            "#FFFFFF",
+            "#9FC2FF",
+            "#FFE94A"
+          ],
+          "porSegundo": 10,
+          "vidaSeg": [
+            0.8,
+            1.5
+          ],
+          "tamCeldas": [
+            0.2,
+            0.4
+          ],
+          "velCeldas": [
+            0.05,
+            0.2
+          ],
+          "gravedadCeldas": 0.0,
+          "origen": "estela",
+          "giroGradosSeg": 60
+        },
+        "textura": "estela_textura.png",
+        "texturaDesplazPxSeg": 40
+      },
+      "captura": {
+        "tipo": "sprite",
+        "sprite": "captura.png",
+        "frames": 12,
+        "fps": 24,
+        "tamCeldas": 14,
+        "destello": "#EEF3FF"
+      },
+      "accesorio": null,
+      "obtencion": {
+        "tipo": "paquete",
+        "paquete": "Paquete Constelación",
+        "precioReal": "US$ 2,99",
+        "texto": "Paquete Constelación (US$ 2,99)"
+      },
+      "implementacion": {
+        "cuerpo": "sprite (idle/movimiento/lobby)",
+        "glow": "procedural (RadialGradient)",
+        "estela": "procedural (brillos) + textura BitmapShader (cuerpo)",
+        "particulas": "procedural (formas simples) ",
+        "captura": "sprite captura.png (12 fotogramas, 24 fps, una vez)"
+      },
+      "retroceso": {
+        "colorEstela": "#FF963C",
+        "brillo": "argb(70,255,150,60)",
+        "nucleo": "#FFEBD2",
+        "nota": "Igual para todos los aspectos: la estela pasa al naranja reservado.",
+        "hojaPersonaje": "movimiento.png",
+        "fpsMultiplicador": 1.35,
+        "particulasRebobinado": {
+          "forma": "chispa",
+          "colores": [
+            "#0F1E5A",
+            "#3B6BFF",
+            "#9FC2FF"
+          ],
+          "porSegundo": 8,
+          "vidaSeg": [
+            0.25,
+            0.45
+          ],
+          "tamCeldas": [
+            0.15,
+            0.25
+          ],
+          "origen": "cabeza",
+          "direccion": "hacia la cabeza"
+        }
+      },
+      "sprite": {
+        "framePx": 128,
+        "celdasPorFrame": 3.2,
+        "anclaPx": [
+          64,
+          64
+        ]
+      },
+      "archivos": {
+        "carpeta": "ciervo_estelar/",
+        "miniatura": "miniaturas/ciervo_estelar.png",
+        "idle": "idle.png",
+        "movimiento": "movimiento.png",
+        "lobby": "lobby.png",
+        "lobby2x": "lobby@2x.png",
+        "estelaTextura": "estela_textura.png",
+        "captura": "captura.png"
+      },
+      "estadoTienda": "proximamente",
+      "textoTienda": "Próximamente"
+    }
+  ]
+}

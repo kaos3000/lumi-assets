@@ -1,0 +1,26 @@
+{
+ "vientre_normal.png": {
+  "fuente": "lumi_normal.webp",
+  "tam": [
+   384,
+   384
+  ],
+  "centro": [
+   103.5,
+   250.5
+  ],
+  "radio": 95.0
+ },
+ "vientre_dibujando.png": {
+  "fuente": "lumi_dibujando.webp",
+  "tam": [
+   384,
+   384
+  ],
+  "centro": [
+   257.5,
+   275.1
+  ],
+  "radio": 59.2
+ }
+}

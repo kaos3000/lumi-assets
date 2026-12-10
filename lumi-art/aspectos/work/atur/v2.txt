@@ -1,0 +1,14 @@
+fenix_alba feliz d0c0f0a4
+fenix_alba aturdido 16ca71fd
+dragon_luz feliz 93775e34
+dragon_luz aturdido 4af0bd60
+ciervo_estelar feliz 9fc091e1
+ciervo_estelar aturdido e90c2cd5
+estrella_fugaz feliz 31710601
+estrella_fugaz aturdido 74849539
+colibri feliz c361a31e
+colibri aturdido 63a89533
+mariposa_vitral feliz 8b01ad1e
+mariposa_vitral aturdido 93b44c3c
+medusa feliz d408391d
+medusa aturdido 273a1f00
